@@ -2,4 +2,4 @@
 ## Jairo González
 ### @JSGONZALEZ26
 
-**Clases de Programación**
+**Clases de Fundamentos de Programación**
