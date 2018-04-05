@@ -6,5 +6,6 @@ Los archivos se subirán al EVA en formato PDF, debido a que el sistema tiene a 
 ## Exposiciones en clase
 Se usará la función _impress.js_ de GitHub, (no se usará Power Point o Prezi)
 ## Repositorios
-Dos repositorios
+Dos repositorios.
+
 Uno para clases y otro para ejercicios
