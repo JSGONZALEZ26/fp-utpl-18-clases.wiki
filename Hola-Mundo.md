@@ -1,3 +1,4 @@
-# Mi primera página de la Wiki
+# Mi primera página de una Wiki
 ## Jairo González
 ### @JSGONZALEZ26
+hr/
